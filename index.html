@@ -315,6 +315,8 @@ table{border-collapse:separate;border-spacing:0;border-radius:var(--r-md);overfl
 .demo input,.demo select{border-radius:var(--r-sm)}
 .small-q{border-radius:2px}
 footer{margin:.6rem;border-radius:var(--r-lg);padding-bottom:5rem}
+.err{color:var(--ink);font-size:.9rem;min-height:0}
+.fine{grid-column:1/-1;max-width:none;font-size:.85rem;color:#b9bbb5;border-top:1px solid rgba(243,240,234,.18);padding-top:1rem}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.js .rv{opacity:1;transform:none}}
 </style>
 <script>document.documentElement.className+=" js"</script>
@@ -326,7 +328,7 @@ footer{margin:.6rem;border-radius:var(--r-lg);padding-bottom:5rem}
 </head>
 <body>
 <div class="bar" id="bar" aria-hidden="true"></div>
-<div class="ann"><p>Admissions open for the 2027 batches. Free scholarship test on 14 December. <a data-wa href="#">Reserve a seat</a></p></div>
+<div class="ann"><p>Admissions open for the 2027 batches. Free scholarship test on 14 December. <a data-wa href="https://wa.me/91XXXXXXXXXX?text=Namaste%2C%20I%20want%20details%20about%20admission%20at%20Shikhar%20Academy." target="_blank" rel="noopener">Reserve a seat</a></p></div>
 
 <header>
   <div class="wrap">
@@ -354,7 +356,7 @@ footer{margin:.6rem;border-radius:var(--r-lg);padding-bottom:5rem}
     <p class="lead">Shikhar Academy teaches Classes 9 to 12 and prepares students for JEE, NEET and UP Board exams. Each batch has at most 30 students, so every child gets asked, checked and helped.</p>
     <div class="cta">
       <a class="btn solid" data-tel href="tel:+91XXXXXXXXXX">Call the centre</a>
-      <a class="btn wa" data-wa href="#">Message on WhatsApp</a>
+      <a class="btn wa" data-wa href="https://wa.me/91XXXXXXXXXX?text=Namaste%2C%20I%20want%20details%20about%20admission%20at%20Shikhar%20Academy." target="_blank" rel="noopener">Message on WhatsApp</a>
     </div>
   </div>
   <div class="stamp" aria-hidden="true">Admissions open 2027</div>
@@ -506,7 +508,7 @@ footer{margin:.6rem;border-radius:var(--r-lg);padding-bottom:5rem}
       <p class="note" style="margin-bottom:1.25rem">Sample figures for demo.</p>
       <h3 style="font-size:1.25rem">Book a free demo class</h3>
       <form class="demo" id="demo">
-        <label>Student's name<input name="nm" type="text" autocomplete="name" required></label>
+        <label>Student's name<input name="nm" type="text" autocomplete="name" aria-describedby="nm-err"><span class="err" id="nm-err" role="alert"></span></label>
         <label>Class or course
           <select name="cl"><option>Class 9</option><option>Class 10</option><option>Class 11 Science</option><option>Class 11 Commerce</option><option>Class 12 Science</option><option>Class 12 Commerce</option><option>JEE Main</option><option>NEET</option></select>
         </label>
@@ -539,7 +541,7 @@ footer{margin:.6rem;border-radius:var(--r-lg);padding-bottom:5rem}
       </address>
       <p class="muted">Two minutes walk from the bus stop. Parking for bicycles and bikes inside the building.</p>
     </div>
-    <div class="map" role="img" aria-label="Map placeholder. Replace with an embedded Google Map of the centre."><span>Map placeholder. Paste the Google Maps embed here.</span></div>
+    <div class="map" role="img" aria-label="Map placeholder. Replace with an embedded Google Map of the centre."><span>Your Google Maps location goes here.</span></div>
   </div>
 </section>
 </main>
@@ -552,25 +554,24 @@ footer{margin:.6rem;border-radius:var(--r-lg);padding-bottom:5rem}
     </div>
     <div>
       <p><a data-tel href="tel:+91XXXXXXXXXX"><span data-cfg="phone">+91 XXXXX XXXXX</span></a></p>
-      <p><a data-wa href="#">WhatsApp us</a></p>
+      <p><a data-wa href="https://wa.me/91XXXXXXXXXX?text=Namaste%2C%20I%20want%20details%20about%20admission%20at%20Shikhar%20Academy." target="_blank" rel="noopener">WhatsApp us</a></p>
     </div>
     <p data-cfg="address">Shikhar Academy, 2nd Floor, Example Complex, Near Main Chauraha, Lucknow, Uttar Pradesh 226010</p>
+    <p class="fine">Demo website made by Amrit. Names, results and reviews are samples.</p>
   </div>
 </footer>
 
-<a class="float" data-wa href="#" aria-label="Chat with Shikhar Academy on WhatsApp">
+<a class="float" data-wa href="https://wa.me/91XXXXXXXXXX?text=Namaste%2C%20I%20want%20details%20about%20admission%20at%20Shikhar%20Academy." target="_blank" rel="noopener" aria-label="Chat with Shikhar Academy on WhatsApp">
   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11.5a8 8 0 0 1-11.9 7L4 20l1.5-4A8 8 0 1 1 20 11.5Z"/><path d="M9 8.5c.3 2.6 2.4 4.8 5.5 6l1-1.4-1.8-.9-.8.7c-.8-.4-1.600-1.200-2-2l.7-.8-.9-1.800Z"/></svg>
   WhatsApp
 </a>
 
 <script>
 /* ========= EDIT THESE FOR EACH CLIENT ========= */
+const PHONE = "91XXXXXXXXXX"; // country code 91 + 10 digits, no spaces or plus
 const CONFIG = {
   name:    "Shikhar Academy",
-  phoneDigits: "91XXXXXXXXXX",          // country code + number, no spaces or plus
-  phoneDisplay: "+91 XXXXX XXXXX",
   address: "Shikhar Academy, 2nd Floor, Example Complex, Near Main Chauraha, Lucknow, Uttar Pradesh 226010",
-  waMessage: "Namaste, I want details about admission.",
   fees:    { f1:"1,800", f2:"3,200", f3:"3,200", f4:"2,400", f5:"4,500", f6:"4,500", reg:"500", disc:"10", sib:"300" },
   results: { r1:"41", r2:"96%", r3:"23", r4:"17", r5:"9" }
 };
@@ -578,10 +579,12 @@ const CONFIG = {
 (function(){
   const $=(s)=>document.querySelectorAll(s);
   $('[data-cfg="name"]').forEach(e=>e.textContent=CONFIG.name);
-  $('[data-cfg="phone"]').forEach(e=>e.textContent=CONFIG.phoneDisplay);
+  const shown="+"+PHONE.slice(0,2)+" "+PHONE.slice(2,7)+" "+PHONE.slice(7);
+  $('[data-cfg="phone"]').forEach(e=>e.textContent=shown);
   $('[data-cfg="address"]').forEach(e=>e.textContent=CONFIG.address);
-  $('[data-tel]').forEach(e=>e.href="tel:+"+CONFIG.phoneDigits);
-  const wa="https://wa.me/"+CONFIG.phoneDigits+"?text="+encodeURIComponent(CONFIG.waMessage);
+  $('[data-tel]').forEach(e=>e.href="tel:+"+PHONE);
+  const wa="https://wa.me/"+PHONE+"?text="+encodeURIComponent("Namaste, I want details about admission at Shikhar Academy.");
+  try{const ld=document.querySelector('script[type="application/ld+json"]');const j=JSON.parse(ld.textContent);j.telephone="+"+PHONE;ld.textContent=JSON.stringify(j)}catch(err){}
   $('[data-wa]').forEach(e=>{e.href=wa;e.target="_blank";e.rel="noopener"});
   $('[data-fee]').forEach(e=>{const v=CONFIG.fees[e.dataset.fee];if(v)e.textContent=v});
   $('[data-res]').forEach(e=>{const v=CONFIG.results[e.dataset.res];if(v)e.textContent=v});
@@ -666,12 +669,16 @@ const CONFIG = {
 (function(){
   const f=document.getElementById('demo');
   if(!f)return;
+  const err=document.getElementById('nm-err');
+  f.elements.nm.addEventListener('input',()=>{err.textContent=""});
   f.addEventListener('submit',e=>{
     e.preventDefault();
-    const nm=f.elements.nm.value.trim(),cl=f.elements.cl.value;
-    const msg="Namaste, I want a free demo class. Student name: "+nm+". Class or course: "+cl+".";
+    const name=f.elements.nm.value.trim(),course=f.elements.cl.value;
+    if(!name){err.textContent="Please enter the student's name";f.elements.nm.focus();return}
+    err.textContent="";
     if(window.chime)window.chime();
-    setTimeout(()=>window.open("https://wa.me/"+CONFIG.phoneDigits+"?text="+encodeURIComponent(msg),"_blank","noopener"),window.soundOn&&window.soundOn()?450:0);
+    const msg="Namaste, I want a free demo class.\nStudent name: "+name+"\nClass or course: "+course;
+    window.open("https://wa.me/"+PHONE+"?text="+encodeURIComponent(msg),"_blank","noopener");
   });
 })();
 </script>
